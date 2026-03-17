@@ -1,0 +1,8 @@
+load("//:defs.bzl", "cc_library_with_config")
+
+cc_library_with_config(
+    name = "file",
+    srcs = ["file_demo.c"],
+    hdrs = ["file_demo.h"],
+    visibility = ["//visibility:public"],
+)

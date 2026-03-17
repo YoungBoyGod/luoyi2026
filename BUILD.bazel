@@ -1,0 +1,23 @@
+# 加载自定义宏
+load(":defs.bzl", "cc_binary_with_config")
+
+# 定义构建配置
+config_setting(
+    name = "release",
+    define_values = {"product": "release"},
+)
+
+config_setting(
+    name = "debug",
+    define_values = {"product": "debug"},
+)
+
+# 使用自定义宏，自动应用配置
+cc_binary_with_config(
+    name = "main",
+    srcs = ["main.c"],
+    deps = [
+        "//lib/io",
+        "//lib/file",
+    ],
+)

@@ -1,0 +1,10 @@
+# 将 Bazel 符号链接输出到 .bazel 目录下
+# 这样可以保持项目根目录整洁
+build --symlink_prefix=.bazel/
+
+# 或者使用以下配置完全禁用符号链接（不推荐，会影响开发体验）
+# build --symlink_prefix=/
+# 定义快捷配置
+# 使用方式: bazel build --config=release //:main
+build:release --define product=release
+build:debug --define product=debug

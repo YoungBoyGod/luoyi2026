@@ -1,0 +1,8 @@
+load("//:defs.bzl", "cc_library_with_config")
+
+cc_library_with_config(
+    name = "io",
+    srcs = ["io_demo.c"],
+    hdrs = ["io_demo.h"],
+    visibility = ["//visibility:public"],
+)

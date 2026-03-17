@@ -1,0 +1,22 @@
+# Bazel 构建产物
+.bazel/
+bazel-*
+
+# CMake 构建产物
+build/
+BUILD/
+
+# 编译产物
+*.o
+*.a
+*.so
+*.dylib
+main
+
+# 运行时产物
+user_info.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp

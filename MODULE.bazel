@@ -1,0 +1,8 @@
+# Bazel 模块配置文件（Bazel 6.0+ 新系统）
+module(
+    name = "cdemo",
+    version = "1.0",
+)
+
+# 声明依赖 rules_cc（C/C++ 规则集）
+bazel_dep(name = "rules_cc", version = "0.0.9")
