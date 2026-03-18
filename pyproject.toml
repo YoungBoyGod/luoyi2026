@@ -1,0 +1,32 @@
+[project]
+name = "cdemo"
+version = "0.1.0"
+description = "Local macOS voice input tool"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+  "faster-whisper>=1.1.0",
+  "huggingface-hub>=0.21",
+  "imageio-ffmpeg>=0.6.0",
+  "pynput>=1.8.1",
+  "pyautogui>=0.9.54",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.5",
+]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "src"]
+testpaths = ["tests"]
